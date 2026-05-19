@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Swift Packers & Movers offers safe and fast home shifting, office relocation, and vehicle transport services with affordable pricing and 24/7 support." />
+  <meta name="keywords" content="packers and movers, home relocation, office shifting, vehicle transport, moving services" />
+  <meta name="author" content="Swift Packers & Movers" />
+  <title>Swift Packers & Movers | Safe & Fast Relocation Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading page">
+    <div class="loader__box">
+      <div class="loader__truck"></div>
+      <p>Loading Swift Packers & Movers...</p>
+    </div>
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <header class="header" id="home">
+    <nav class="navbar">
+      <a href="#home" class="logo" aria-label="Swift Packers & Movers home">
+        <span class="logo__icon"><i class="fa-solid fa-truck-moving"></i></span>
+        <span class="logo__text">Swift Packers & Movers</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <p class="hero__tag">Trusted Moving Solutions</p>
+        <h1>Safe & Fast Packers and Movers Services</h1>
+        <p class="hero__subtitle">Reliable home shifting, office relocation, and vehicle transport solutions.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">Get Quote</a>
+          <a href="tel:+919999999999" class="btn btn--secondary">Call Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section reveal" id="services">
+      <div class="section__heading">
+        <span class="section__eyebrow">Our Services</span>
+        <h2>Moving made simple, safe, and stress-free.</h2>
+        <p>We handle every step with care so your move feels organized from start to finish.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card__icon"><i class="fa-solid fa-house"></i></div>
+          <h3>Home Relocation</h3>
+          <p>Careful packing, secure loading, and smooth delivery for apartments, villas, and family homes.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon"><i class="fa-solid fa-briefcase"></i></div>
+          <h3>Office Shifting</h3>
+          <p>Fast, organized office moves with minimal downtime for documents, furniture, and equipment.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon"><i class="fa-solid fa-car-side"></i></div>
+          <h3>Vehicle Transport</h3>
+          <p>Safe transport for cars and bikes using dependable carriers and careful handling.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section reveal" id="about">
+      <div class="about__grid">
+        <div class="about__content">
+          <span class="section__eyebrow">About Us</span>
+          <h2>Professional movers you can trust.</h2>
+          <p>Swift Packers & Movers helps families and businesses relocate with confidence. Our team focuses on safety, speed, and clear communication at every stage of the moving process.</p>
+          <ul class="trust-list">
+            <li><i class="fa-solid fa-circle-check"></i> Experienced Team</li>
+            <li><i class="fa-solid fa-circle-check"></i> Safe Packaging</li>
+            <li><i class="fa-solid fa-circle-check"></i> Affordable Pricing</li>
+            <li><i class="fa-solid fa-circle-check"></i> 24/7 Support</li>
+          </ul>
+        </div>
+
+        <div class="about__image">
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80" alt="Professional movers loading packed boxes into a moving truck" />
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section reveal" id="contact">
+      <div class="section__heading">
+        <span class="section__eyebrow">Contact Us</span>
+        <h2>Request a quick moving quote.</h2>
+        <p>Fill out the form and our team will contact you shortly.</p>
+      </div>
+
+      <form class="contact-form" id="quoteForm" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required />
+          <small class="error" data-error-for="name"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required />
+          <small class="error" data-error-for="phone"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="service">Service Selection</label>
+          <select id="service" name="service" required>
+            <option value="">Choose a service</option>
+            <option value="Home Relocation">Home Relocation</option>
+            <option value="Office Shifting">Office Shifting</option>
+            <option value="Vehicle Transport">Vehicle Transport</option>
+          </select>
+          <small class="error" data-error-for="service"></small>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--full">Submit Request</button>
+        <p class="form-note">We respect your privacy and never share your details.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div>
+        <h3>Swift Packers & Movers</h3>
+        <p>Safe, fast, and affordable relocation services for homes, offices, and vehicles.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Swift Packers & Movers. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
